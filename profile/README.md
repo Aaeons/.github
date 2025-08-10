@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+
+Building puzzled/modular entities for sustainability and futurism. 
+
 Aaeons is a layered organization that takes ops and other entities and makes sure they are production/enterprise/service ready. 
 Protection, rules, ethics, morals, code, computer science, math, data + more. 
 
